@@ -1,0 +1,2 @@
+agora-python-sdk==1.1.0
+websockets==10.4
